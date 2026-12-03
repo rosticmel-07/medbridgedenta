@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.vercel/
+.claude/
+*.log
+.env*
+scratch/
+SUMMARY.md
+AUDIT.md
+DESIGN.md
